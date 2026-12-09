@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Penzión Zuzana – ubytovanie v Habovke pod Roháčmi</title>
-<meta name="description" content="Penzión Zuzana v Habovke na Orave. Rodinné izby s kuchynkou a balkónom, záhrada s ohniskom, parkovanie zadarmo a lyžovanie priamo od dverí. Roháče a Zuberec na skok.">
+<meta name="description" content="Penzión Zuzana v Habovke na Orave. Izby s kúpeľňou, apartmán so samostatným vchodom, celá chalupa pre 12 osôb. 500 m od lyžiarskeho strediska Zuberec – Janovky, pod Roháčmi.">
 <meta property="og:title" content="Penzión Zuzana – Habovka, Roháče">
 <meta property="og:description" content="Rodinné izby s kuchynkou a balkónom, záhrada a lyže od dverí. Rezervujte priamo, bez provízie.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Penzión Zuzana","telephone":"+421902212769","address":{"@type":"PostalAddress","streetAddress":"Andreja Pavču 272","postalCode":"027 32","addressLocality":"Habovka","addressCountry":"SK"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"9.4","bestRating":"10","ratingCount":"61"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Penzión Zuzana","telephone":"+421902212769","address":{"@type":"PostalAddress","streetAddress":"Andreja Pavču 272","postalCode":"027 32","addressLocality":"Habovka","addressCountry":"SK"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"9.3","bestRating":"10","ratingCount":"56"}}</script>
 <style>
 :root{--ink:#1f2a24;--forest:#2c4a3b;--forest2:#203629;--cream:#f7f2e9;--paper:#fffdf8;--wood:#b9793e;--wood2:#9a6131;--muted:#5f6b63;--line:#e4dccd;--r:18px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -87,6 +87,11 @@ h2{font-size:clamp(2rem,4vw,2.8rem);margin:10px 0 16px}
 .lb{position:fixed;inset:0;background:rgba(15,20,17,.92);display:none;align-items:center;justify-content:center;z-index:99;padding:20px}
 .lb.on{display:flex}.lb img{max-width:100%;max-height:90vh;border-radius:10px}
 .lb .x{position:absolute;top:16px;right:20px;font-size:2.2rem;color:#fff;background:none;border:0;cursor:pointer}
+.bars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 28px;margin-top:30px}
+.bar b{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+.bar i{display:block;height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i:after{content:"";display:block;height:100%;width:var(--w);background:linear-gradient(90deg,var(--forest),#4f7a5f);border-radius:9px}
+@media(max-width:700px){.bars{grid-template-columns:1fr}}
 .near{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
 .near div{display:flex;justify-content:space-between;gap:12px;padding:16px 18px;border-radius:14px;background:var(--paper);border:1px solid var(--line)}
 .near span{color:var(--wood2);font-weight:600;white-space:nowrap}
@@ -131,7 +136,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <body>
 <header id="hdr"><div class="wrap nav">
   <a class="brand" href="#"><svg viewBox="0 0 32 32" fill="none"><path d="M2 26 11 11l5 7 4-5 10 13z" fill="#e9b57a"/><path d="M11 11l2.6 4.3L11 14l-2.2 2.4z" fill="#fff"/></svg><span id="t-nazov">Penzión Zuzana</span></a>
-  <ul><li><a href="#ubytovanie">Ubytovanie</a></li><li><a href="#vybavenie">Vybavenie</a></li><li><a href="#okolie">Okolie</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+  <ul><li><a href="#ubytovanie">Ubytovanie</a></li><li><a href="#vybavenie">Vybavenie</a></li><li><a href="#hodnotenia">Hodnotenia</a></li><li><a href="#okolie">Okolie</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
   <a class="btn btn-wood" href="#rezervacia">Rezervovať</a>
 </div></header>
 
@@ -163,15 +168,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <section id="o-nas"><div class="wrap about">
   <div class="reveal"><div class="kicker">O penzióne</div><h2>Pokoj Oravy, hory na dosah</h2><p class="lead" id="t-onas"></p></div>
   <div class="reveal"><img id="onas-foto" class="onas-img" src="/images/dom-leto.jpg" alt="Penzión Zuzana v Habovke" loading="lazy"><div class="facts">
-    <div class="fact"><b>9,4</b><span>hodnotenie hostí</span></div>
-    <div class="fact"><b>0 m</b><span>na lyže priamo od dverí</span></div>
-    <div class="fact"><b>15 min</b><span>do Roháčov</span></div>
+    <div class="fact"><b>9,9</b><span>hodnotenie čistoty</span></div>
+    <div class="fact"><b>500 m</b><span>na lyže do Janoviek</span></div>
+    <div class="fact"><b>12</b><span>lôžok – celá chalupa pre partiu</span></div>
     <div class="fact"><b>zadarmo</b><span>parkovanie a Wi-Fi</span></div>
   </div></div>
 </div></section>
 
 <section id="ubytovanie" class="alt"><div class="wrap">
-  <div class="reveal"><div class="kicker">Ubytovanie</div><h2>Izby s kuchynkou a balkónom</h2><p class="lead">Každá izba má vlastnú kúpeľňu, kuchynku a balkón s výhľadom na hory. Ideálne pre rodiny s deťmi aj partie na lyžovačku.</p></div>
+  <div class="reveal"><div class="kicker">Ubytovanie</div><h2>Izby a apartmán</h2><p class="lead">Každá izba má vlastnú kúpeľňu. Prenajať si môžete jednotlivé izby, apartmán so samostatným vchodom alebo celú chalupu pre partiu až 12 osôb.</p></div>
   <div class="rooms" id="rooms"></div>
 </div></section>
 
@@ -185,8 +190,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="gal" id="gal"></div>
 </div></section>
 
+<section id="hodnotenia" class="alt"><div class="wrap">
+  <div class="reveal"><div class="kicker">Hodnotenia hostí</div><h2><span id="h-sk">9,3</span> z 10 – hostia sú nadšení</h2><p class="lead">Podľa <span id="h-poc">56</span> hodnotení na Bookingu. Hostia najviac chvália čistotu, pohodlné postele a tichú lokalitu.</p></div>
+  <div class="bars" id="bars"></div>
+</div></section>
+
 <section id="okolie"><div class="wrap">
-  <div class="reveal"><div class="kicker">Okolie</div><h2>Roháče, lyžovačka a Orava</h2><p class="lead">V zime lyžovačka v Zuberci a na Spálenej, v lete túry do Roháčov, Múzeum oravskej dediny, Oravský hrad či Tatralandia.</p></div>
+  <div class="reveal"><div class="kicker">Okolie</div><h2>Roháče, lyžovačka a Orava</h2><p class="lead">V zime lyžovačka v Zuberci – Janovkách, v lete túry do Roháčov a na Baníkov, Múzeum oravskej dediny, termálne kúpaliská Oravice, Bešeňová a Tatralandia.</p></div>
   <div class="near" id="near"></div>
   <dl class="info" id="info"></dl>
 </div></section>
@@ -194,11 +204,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <section id="rezervacia" style="padding-top:20px"><div class="wrap">
   <div class="book reveal">
     <div><div class="kicker" style="color:#e9b57a">Rezervácia</div><h2>Rezervujte priamo u nás</h2><p class="lead">Napíšte nám termín a počet osôb. Ozveme sa s voľnými izbami a cenou.</p>
-      <ul><li>Bez provízie – výhodnejšie ako cez portály</li><li>Odpoveď zvyčajne v ten istý deň</li><li>Osobný prístup majiteľky</li></ul></div>
+      <ul><li>Bez provízie – výhodnejšie ako cez portály</li><li>Celá chalupa pre partiu až 12 osôb</li><li>Hovoríme aj po nemecky a poľsky</li></ul></div>
     <form id="form">
       <label>Príchod<input type="date" name="od" required></label>
       <label>Odchod<input type="date" name="do" required></label>
-      <label>Dospelí<select name="dospeli"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+      <label>Dospelí<select name="dospeli"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></label>
       <label>Deti<select name="deti"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
       <label class="full">Meno<input name="meno" required placeholder="Vaše meno"></label>
       <label class="full">Poznámka<textarea name="pozn" rows="3" placeholder="Napr. vek detí, pes, otázky…"></textarea></label>
@@ -236,6 +246,7 @@ fetch('site.json',{cache:'no-store'}).then(r=>r.json()).then(D=>{
   $('rooms').innerHTML=(D.izby||[]).map(r=>`<article class="room reveal">${r.foto?`<div class="ph"><img src="${esc(r.foto)}" alt="${esc(r.nazov)}" loading="lazy"></div>`:''}<div class="tx"><h3>${esc(r.nazov)}</h3><p>${esc(r.popis)}</p></div></article>`).join('');
   $('feats').innerHTML=(D.vybavenie||[]).map((f,i)=>`<div class="feat reveal"><i>${svg(ICK[i%ICK.length])}</i><h3>${esc(f.nazov)}</h3><p>${esc(f.popis)}</p></div>`).join('');
   $('near').innerHTML=(D.okolie||[]).map(o=>`<div class="reveal"><b>${esc(o.nazov)}</b><span>${esc(o.vzdialenost)}</span></div>`).join('');
+  $('h-sk').textContent=D.hodnotenie;$('h-poc').textContent=D.pocet_hodnoteni;$('bars').innerHTML=(D.hodnotenie_kategorie||[]).map(([n,v])=>`<div class="bar reveal"><b>${esc(n)}<span>${esc(v)}</span></b><i style="--w:${parseFloat(String(v).replace(',','.'))*10}%"></i></div>`).join('');
   $('info').innerHTML=(D.info||[]).map(o=>`<div><dt>${esc(o.nazov)}</dt><dd>${esc(o.text)}</dd></div>`).join('');
   const G=(D.galeria||[]).filter(g=>g.foto);
   if(G.length){$('galeria').hidden=false;$('gal').innerHTML=G.map((g,i)=>`<button aria-label="Zväčšiť fotku"><img src="${esc(g.foto)}" alt="${esc(g.popis||'Penzión Zuzana')}" loading="lazy"></button>`).join('');

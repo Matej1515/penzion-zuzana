@@ -1,77 +1,85 @@
 {
   "nazov": "Penzión Zuzana",
-  "podnadpis": "Ubytovanie v Habovke pod Roháčmi",
-  "hero_text": "Rodinné izby s kuchynkou a balkónom s výhľadom na hory, záhrada s ohniskom a lyžovačka priamo od dverí. Tichý kút Oravy, odkiaľ máte Roháče na dosah.",
-  "hodnotenie": "9,4",
-  "pocet_hodnoteni": "61",
-  "o_nas": "Penzión Zuzana stojí v tichej časti Habovky, len kúsok od centra obce a pár minút od Zuberca a Roháčov. Hostia si u nás najviac pochvaľujú čistotu, pohodlné postele, dobre vybavenú kuchynku a pokoj. Či prídete na lyžovačku, na túry do Roháčov alebo len oddychovať s rodinou, radi vás privítame.",
+  "podnadpis": "Chalupa v Habovke pod Roháčmi",
+  "hero_text": "Útulné izby s kúpeľňou, apartmán so samostatným vchodom a celá chalupa pre partiu až 12 osôb. Lyžiarske stredisko Zuberec – Janovky len 500 m od dverí.",
+  "hodnotenie": "9,3",
+  "pocet_hodnoteni": "56",
+  "o_nas": "Chalupa Zuzana stojí v krásnom horskom prostredí Oravy, pod Roháčmi a Západnými Tatrami. V zime máte len 500 metrov na lyžovačku v Zuberci – Janovkách, v lete turistické a cyklistické chodníky priamo z obce a v okolí termálne kúpaliská Oravice, Bešeňová a Tatralandia. Hostia u nás chvália najmä čistotu, pohodlné postele, dobre vybavenú kuchyňu a tichú lokalitu pri potôčiku.",
   "izby": [
     {
-      "nazov": "Izba v podkroví",
-      "popis": "Priestranná izba pod strechou s viacerými lôžkami a vlastnou kúpeľňou. Ideálna pre rodiny s deťmi aj partie.",
+      "nazov": "Štvorlôžková izba s balkónom",
+      "popis": "4 samostatné lôžka, vlastná kúpeľňa so sprchovacím kútom a WC, satelitná TV a balkón s výhľadom na hory. Na prízemí spoločná kuchyňa a spoločenská miestnosť.",
       "foto": "/images/izba-podkrovie.jpg"
     },
     {
-      "nazov": "Apartmán na prízemí",
-      "popis": "Spálňa s vlastnou kuchynkou, jedálenským stolíkom a samostatným vchodom. V lete príjemne chladný.",
+      "nazov": "Štúdiový apartmán",
+      "popis": "Samostatný vchod, manželská posteľ a rozťahovací gauč pre 4 osoby. Vlastná kuchyňa (sklokeramická doska, chladnička s mrazničkou, mikrovlnka, kávovar), kúpeľňa a TV.",
       "foto": "/images/apartman.jpg"
     },
     {
-      "nazov": "Izba s balkónom",
-      "popis": "Svetlá izba s manželskou posteľou aj samostatnými lôžkami, sedením a vlastnou kúpeľňou.",
+      "nazov": "Štvorlôžková izba",
+      "popis": "4 samostatné lôžka, vlastná kúpeľňa so sprchovacím kútom a WC a satelitná TV. Ideálna pre rodinu alebo kamarátov.",
       "foto": "/images/izba-modra.jpg"
     }
   ],
   "vybavenie": [
     {
-      "nazov": "Kuchynka v izbe",
-      "popis": "Varná doska, chladnička, rýchlovarná kanvica a riad"
+      "nazov": "Plne vybavené kuchyne",
+      "popis": "Spoločná kuchyňa pre izby a vlastná kuchyňa v apartmáne – sporák, chladnička s mrazničkou, mikrovlnka, kanvica"
     },
     {
-      "nazov": "Balkón s výhľadom",
-      "popis": "Každá izba má balkón s výhľadom na okolité hory"
+      "nazov": "Kúpeľňa ku každej izbe",
+      "popis": "Sprchovací kút a WC, uteráky a posteľná bielizeň v cene"
     },
     {
-      "nazov": "Záhrada a ohnisko",
-      "popis": "Gril, ohnisko, posedenie vonku a miesto na piknik"
+      "nazov": "Altánok s grilom",
+      "popis": "Záhradné posedenie, murovaný gril a ohnisko"
     },
     {
-      "nazov": "Lyže od dverí",
-      "popis": "Na svah sa dostanete priamo od penziónu"
+      "nazov": "Lyžovačka 500 m",
+      "popis": "Zuberec – Janovky: 4 vleky, večerné lyžovanie, škola, skiservis a požičovňa"
     },
     {
-      "nazov": "Parkovanie zadarmo",
-      "popis": "Súkromné parkovanie priamo vo dvore"
+      "nazov": "Parkovanie vo dvore",
+      "popis": "Bezplatné súkromné parkovanie priamo pri chalupe"
     },
     {
-      "nazov": "Wi-Fi a TV",
-      "popis": "Rýchle Wi-Fi v celom penzióne a satelitná TV"
+      "nazov": "Wi-Fi a satelitná TV",
+      "popis": "Hostia hodnotia Wi-Fi na 10 z 10"
     }
   ],
   "okolie": [
     {
-      "nazov": "Roháče a Ťatliakova chata",
-      "vzdialenost": "15 min autom"
+      "nazov": "Lyžiarske stredisko Zuberec – Janovky",
+      "vzdialenost": "500 m"
     },
     {
-      "nazov": "Skipark Zuberec – Janovky",
-      "vzdialenost": "5 min autom"
+      "nazov": "Františkova Huta",
+      "vzdialenost": "9 km"
     },
     {
-      "nazov": "Múzeum oravskej dediny",
-      "vzdialenost": "10 min autom"
+      "nazov": "Tatranský národný park – Roháče",
+      "vzdialenost": "10 km"
+    },
+    {
+      "nazov": "Vrchol Baníkov (2178 m)",
+      "vzdialenost": "11 km"
+    },
+    {
+      "nazov": "Múzeum oravskej dediny – Brestová",
+      "vzdialenost": "5 km"
     },
     {
       "nazov": "Oravský hrad",
-      "vzdialenost": "27 km"
+      "vzdialenost": "28 km"
     },
     {
       "nazov": "Aquapark Tatralandia",
-      "vzdialenost": "32 km"
+      "vzdialenost": "30 km"
     },
     {
-      "nazov": "Oravská priehrada",
-      "vzdialenost": "25 km"
+      "nazov": "Reštaurácie (Pizzeria Uno, Penzión u Michala)",
+      "vzdialenost": "1,5 km"
     }
   ],
   "info": [
@@ -81,15 +89,23 @@
     },
     {
       "nazov": "Odchod",
-      "text": "do 10:00"
+      "text": "9:00 – 10:00"
+    },
+    {
+      "nazov": "Minimálny pobyt",
+      "text": "2 noci"
     },
     {
       "nazov": "Deti",
-      "text": "vítané, prístelka do 11 rokov 6 € / noc"
+      "text": "vítané, od 12 r. ako dospelí"
+    },
+    {
+      "nazov": "Prístelka 0 – 11 r.",
+      "text": "6 € / noc na požiadanie"
     },
     {
       "nazov": "Zvieratá",
-      "text": "po dohode"
+      "text": "na požiadanie"
     },
     {
       "nazov": "Platba",
@@ -97,7 +113,11 @@
     },
     {
       "nazov": "Fajčenie",
-      "text": "nefajčiarsky penzión"
+      "text": "nefajčiarska chalupa"
+    },
+    {
+      "nazov": "Jazyky",
+      "text": "SK, DE, PL, EN, RU"
     }
   ],
   "galeria": [
@@ -141,5 +161,31 @@
   "telefon": "0902 212 769",
   "telefon_medzinarodny": "421902212769",
   "adresa": "Andreja Pavču 272, 027 32 Habovka",
-  "o_nas_foto": "/images/dom-leto.jpg"
+  "o_nas_foto": "/images/dom-leto.jpg",
+  "hodnotenie_kategorie": [
+    [
+      "Čistota",
+      "9,9"
+    ],
+    [
+      "Pomer cena/kvalita",
+      "9,8"
+    ],
+    [
+      "Poloha",
+      "9,7"
+    ],
+    [
+      "Pohodlie",
+      "9,6"
+    ],
+    [
+      "Personál",
+      "9,3"
+    ],
+    [
+      "Wi-Fi",
+      "10"
+    ]
+  ]
 }

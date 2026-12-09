@@ -122,28 +122,40 @@
   ],
   "galeria": [
     {
+      "foto": "/images/dom-zima.jpg",
+      "popis": "Penzión Zuzana v zime"
+    },
+    {
       "foto": "/images/dom-leto.jpg",
-      "popis": "Chalupa v lete"
+      "popis": "Penzión v lete"
+    },
+    {
+      "foto": "/images/izba-podkrovie.jpg",
+      "popis": "Izba v podkroví"
+    },
+    {
+      "foto": "/images/kuchyna.jpg",
+      "popis": "Kuchyňa"
+    },
+    {
+      "foto": "/images/altanok-gril.jpg",
+      "popis": "Altánok s grilom"
+    },
+    {
+      "foto": "/images/apartman.jpg",
+      "popis": "Apartmán s kuchynkou"
     },
     {
       "foto": "/images/izba-pohovka.jpg",
       "popis": "Izba s pohovkou"
     },
     {
-      "foto": "/images/kuchyna-spolocna.jpg",
-      "popis": "Spoločenská miestnosť"
+      "foto": "/images/izba-modra.jpg",
+      "popis": "Izba s balkónom"
     },
     {
       "foto": "/images/altanok.jpg",
       "popis": "Altánok v záhrade"
-    },
-    {
-      "foto": "/images/izba-balkon.jpg",
-      "popis": "Izba s balkónom"
-    },
-    {
-      "foto": "/images/kupelna.jpg",
-      "popis": "Kúpeľňa"
     }
   ],
   "telefon": "0902 212 769",

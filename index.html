@@ -231,7 +231,7 @@ fetch('site.json',{cache:'no-store'}).then(r=>r.json()).then(D=>{
   TEL=D.telefon_medzinarodny||TEL;
   ['hero-tel','c-tel'].forEach(i=>$(i).href='tel:+'+TEL);document.querySelectorAll('.mbar .call').forEach(a=>a.href='tel:+'+TEL);
   $('c-tel').textContent=D.telefon;$('c-adr').textContent=D.adresa;
-  $('rooms').innerHTML=(D.izby||[]).map(r=>`<article class="room reveal"><div class="ph">${r.foto?`<img src="${esc(r.foto)}" alt="${esc(r.nazov)}" loading="lazy">`:'Fotka izby'}</div><div class="tx"><h3>${esc(r.nazov)}</h3><p>${esc(r.popis)}</p></div></article>`).join('');
+  $('rooms').innerHTML=(D.izby||[]).map(r=>`<article class="room reveal">${r.foto?`<div class="ph"><img src="${esc(r.foto)}" alt="${esc(r.nazov)}" loading="lazy"></div>`:''}<div class="tx"><h3>${esc(r.nazov)}</h3><p>${esc(r.popis)}</p></div></article>`).join('');
   $('feats').innerHTML=(D.vybavenie||[]).map((f,i)=>`<div class="feat reveal"><i>${svg(ICK[i%ICK.length])}</i><h3>${esc(f.nazov)}</h3><p>${esc(f.popis)}</p></div>`).join('');
   $('near').innerHTML=(D.okolie||[]).map(o=>`<div class="reveal"><b>${esc(o.nazov)}</b><span>${esc(o.vzdialenost)}</span></div>`).join('');
   $('info').innerHTML=(D.info||[]).map(o=>`<div><dt>${esc(o.nazov)}</dt><dd>${esc(o.text)}</dd></div>`).join('');

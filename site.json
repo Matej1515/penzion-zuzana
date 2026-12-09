@@ -1,0 +1,40 @@
+{
+  "nazov": "Penzión Zuzana",
+  "podnadpis": "Ubytovanie v Habovke pod Roháčmi",
+  "hero_text": "Rodinné izby s kuchynkou a balkónom s výhľadom na hory, záhrada s ohniskom a lyžovačka priamo od dverí. Tichý kút Oravy, odkiaľ máte Roháče na dosah.",
+  "hodnotenie": "9,4",
+  "pocet_hodnoteni": "61",
+  "o_nas": "Penzión Zuzana stojí v tichej časti Habovky, len kúsok od centra obce a pár minút od Zuberca a Roháčov. Hostia si u nás najviac pochvaľujú čistotu, pohodlné postele, dobre vybavenú kuchynku a pokoj. Či prídete na lyžovačku, na túry do Roháčov alebo len oddychovať s rodinou, radi vás privítame.",
+  "izby": [
+    { "nazov": "Rodinná izba", "popis": "Pre 2 – 4 osoby. Manželská posteľ alebo samostatné lôžka, rozkladacia pohovka, vlastná kúpeľňa, kuchynka a balkón s výhľadom na hory." },
+    { "nazov": "Izba pre partiu", "popis": "4 samostatné lôžka, vlastná kúpeľňa a jedálenský kút. Ideálne pre kamarátov na lyžovačke alebo túrach." }
+  ],
+  "vybavenie": [
+    { "nazov": "Kuchynka v izbe", "popis": "Varná doska, chladnička, rýchlovarná kanvica a riad" },
+    { "nazov": "Balkón s výhľadom", "popis": "Každá izba má balkón s výhľadom na okolité hory" },
+    { "nazov": "Záhrada a ohnisko", "popis": "Gril, ohnisko, posedenie vonku a miesto na piknik" },
+    { "nazov": "Lyže od dverí", "popis": "Na svah sa dostanete priamo od penziónu" },
+    { "nazov": "Parkovanie zadarmo", "popis": "Súkromné parkovanie priamo vo dvore" },
+    { "nazov": "Wi-Fi a TV", "popis": "Rýchle Wi-Fi v celom penzióne a satelitná TV" }
+  ],
+  "okolie": [
+    { "nazov": "Roháče a Ťatliakova chata", "vzdialenost": "15 min autom" },
+    { "nazov": "Skipark Zuberec – Janovky", "vzdialenost": "5 min autom" },
+    { "nazov": "Múzeum oravskej dediny", "vzdialenost": "10 min autom" },
+    { "nazov": "Oravský hrad", "vzdialenost": "27 km" },
+    { "nazov": "Aquapark Tatralandia", "vzdialenost": "32 km" },
+    { "nazov": "Oravská priehrada", "vzdialenost": "25 km" }
+  ],
+  "info": [
+    { "nazov": "Príchod", "text": "15:00 – 22:00" },
+    { "nazov": "Odchod", "text": "do 10:00" },
+    { "nazov": "Deti", "text": "vítané, prístelka do 11 rokov 6 € / noc" },
+    { "nazov": "Zvieratá", "text": "po dohode" },
+    { "nazov": "Platba", "text": "v hotovosti" },
+    { "nazov": "Fajčenie", "text": "nefajčiarsky penzión" }
+  ],
+  "galeria": [],
+  "telefon": "0902 212 769",
+  "telefon_medzinarodny": "421902212769",
+  "adresa": "Andreja Pavču 272, 027 32 Habovka"
+}

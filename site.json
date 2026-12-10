@@ -130,11 +130,27 @@
       "popis": "Chalupa v lete"
     },
     {
+      "foto": "/images/balkon.jpg",
+      "popis": "Balkón"
+    },
+    {
       "foto": "/images/izba-podkrovie.jpg",
       "popis": "Izba"
     },
     {
+      "foto": "/images/izba-postel.jpg",
+      "popis": "Izba"
+    },
+    {
       "foto": "/images/apartman.jpg",
+      "popis": "Apartmán"
+    },
+    {
+      "foto": "/images/apartman-kuchyna.jpg",
+      "popis": "Apartmán s kuchynkou"
+    },
+    {
+      "foto": "/images/apartman-vstup.jpg",
       "popis": "Apartmán"
     },
     {
@@ -146,12 +162,24 @@
       "popis": "Izba s pohovkou"
     },
     {
+      "foto": "/images/sprcha.jpg",
+      "popis": "Sprchovací kút"
+    },
+    {
       "foto": "/images/izba-modra.jpg",
       "popis": "Štvorlôžková izba"
     },
     {
       "foto": "/images/kupelna.jpg",
       "popis": "Kúpeľňa"
+    },
+    {
+      "foto": "/images/chodba-izba.jpg",
+      "popis": "Vstup do izby"
+    },
+    {
+      "foto": "/images/schody.jpg",
+      "popis": "Schodisko"
     },
     {
       "foto": "/images/kuchyna.jpg",
@@ -162,12 +190,20 @@
       "popis": "Spoločenská miestnosť"
     },
     {
+      "foto": "/images/spolocenska.jpg",
+      "popis": "Spoločenská miestnosť"
+    },
+    {
       "foto": "/images/altanok-gril.jpg",
       "popis": "Altánok s grilom"
     },
     {
       "foto": "/images/altanok.jpg",
       "popis": "Altánok v záhrade"
+    },
+    {
+      "foto": "/images/ohnisko.jpg",
+      "popis": "Ohnisko v záhrade"
     }
   ],
   "telefon": "0902 212 769",

@@ -9,12 +9,12 @@
     {
       "nazov": "Štvorlôžková izba s balkónom",
       "popis": "4 samostatné lôžka, vlastná kúpeľňa so sprchovacím kútom a WC, satelitná TV a balkón s výhľadom na hory. Na prízemí spoločná kuchyňa a spoločenská miestnosť.",
-      "foto": "/images/izba-podkrovie.jpg"
+      "foto": "/images/apartman.jpg"
     },
     {
       "nazov": "Štúdiový apartmán",
       "popis": "Samostatný vchod, manželská posteľ pre 2 osoby a rozkladací gauč pre ďalšie 2. Vlastná kuchyňa (sklokeramická doska, chladnička s mrazničkou, mikrovlnka, kávovar), kúpeľňa a TV.",
-      "foto": "/images/apartman.jpg"
+      "foto": "/images/izba-podkrovie.jpg"
     },
     {
       "nazov": "Štvorlôžková izba",
@@ -101,7 +101,7 @@
     },
     {
       "nazov": "Prístelka 0 – 11 r.",
-      "text": "6 € / noc na požiadanie"
+      "text": "na požiadanie, cenu vám povieme pri rezervácii"
     },
     {
       "nazov": "Zvieratá",
@@ -123,27 +123,23 @@
   "galeria": [
     {
       "foto": "/images/dom-zima.jpg",
-      "popis": "Penzión Zuzana v zime"
+      "popis": "Chalupa v zime"
     },
     {
       "foto": "/images/dom-leto.jpg",
-      "popis": "Penzión v lete"
+      "popis": "Chalupa v lete"
     },
     {
       "foto": "/images/izba-podkrovie.jpg",
-      "popis": "Izba v podkroví"
-    },
-    {
-      "foto": "/images/kuchyna.jpg",
-      "popis": "Kuchyňa"
-    },
-    {
-      "foto": "/images/altanok-gril.jpg",
-      "popis": "Altánok s grilom"
+      "popis": "Izba"
     },
     {
       "foto": "/images/apartman.jpg",
-      "popis": "Apartmán s kuchynkou"
+      "popis": "Apartmán"
+    },
+    {
+      "foto": "/images/izba-balkon.jpg",
+      "popis": "Izba s balkónom"
     },
     {
       "foto": "/images/izba-pohovka.jpg",
@@ -151,7 +147,23 @@
     },
     {
       "foto": "/images/izba-modra.jpg",
-      "popis": "Izba s balkónom"
+      "popis": "Štvorlôžková izba"
+    },
+    {
+      "foto": "/images/kupelna.jpg",
+      "popis": "Kúpeľňa"
+    },
+    {
+      "foto": "/images/kuchyna.jpg",
+      "popis": "Kuchyňa"
+    },
+    {
+      "foto": "/images/kuchyna-spolocna.jpg",
+      "popis": "Spoločenská miestnosť"
+    },
+    {
+      "foto": "/images/altanok-gril.jpg",
+      "popis": "Altánok s grilom"
     },
     {
       "foto": "/images/altanok.jpg",
